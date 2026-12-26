@@ -37,3 +37,7 @@ for modem in (LoRa(sf=7, bw=125000, cr=1),
 ## Integration
 
 Construct modems in the calling application, which owns its frame format, radio settings, timing, frequency corrections and link identifiers. No host paths, drivers or consumer repositories are needed for the core tests.
+
+## License
+
+[MIT](LICENSE)
